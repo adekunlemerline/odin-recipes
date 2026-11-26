@@ -4,6 +4,5 @@ this project is a part of the Odin project's Foundations course.its a simple rec
 
 #skills demonstrated
 *  HTML boilerplate structure 
-*  working with text, list, and links
-*  Adding and displaying images 
+ v*  Adding and displaying images 
 *  using Git for version control and GitHub for remomte hosting 
